@@ -1,0 +1,4 @@
+# BitAnime Pro v147.8 (Build 158) — Checksums
+# NOTE: Signed Release APK was not built in this headless sandbox (no Android SDK / private keystore).
+# GitHub Actions (.github/workflows/build-apk.yml) automatically generates real SHA-256 checksums for
+# BitAnime-Pro-v147.8-Release-Signed.apk and latest.json during the Release build.

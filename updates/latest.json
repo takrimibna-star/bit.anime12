@@ -1,0 +1,16 @@
+{
+  "versionName": "147.8",
+  "versionCode": 158,
+  "apkAssetName": "BitAnime-Pro-v147.8-Release-Signed.apk",
+  "apkUrl": "REPLACE_BY_GITHUB_ACTIONS_WITH_HTTPS_RELEASE_URL",
+  "apkSizeBytes": 0,
+  "sha256": "REPLACE_BY_GITHUB_ACTIONS_WITH_REAL_64_CHAR_SHA256",
+  "releaseNotes": [
+    "v147.8: Preserved v147.6 Hero Banner, Settings, Watch Order & Verified Poster Lock",
+    "Fixed episode click playback bug: clicking any episode opens sticky video player immediately even before uploading",
+    "Gallery-safe OPFS + 4MB Chunked IndexedDB video vault with accurate MB storage display"
+  ],
+  "minimumSupportedVersionCode": 94,
+  "mandatory": false,
+  "publishedAt": "REPLACE_BY_GITHUB_ACTIONS_WITH_ISO8601_UTC"
+}
